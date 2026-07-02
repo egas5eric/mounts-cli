@@ -1,0 +1,9 @@
+[package]
+name = "mounts-cli"
+version = "0.1.0"
+edition = "2021"
+authors = ["Bram Kramer"]
+license = "MIT"
+description = "Print mounted filesystems filtered by type, option, or mount-point prefix"
+
+[dependencies]
