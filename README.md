@@ -43,6 +43,15 @@ $ mounts --option nosuid --count --table fstab.sample
 1
 ```
 
+## Reading a saved table
+
+```
+mounts --table ./fstab.sample --type tmpfs
+```
+
+Tables captured on other hosts work as long as they keep the four leading
+columns; trailing dump and pass numbers are ignored.
+
 ## Exit codes
 
 | Code | Meaning |
